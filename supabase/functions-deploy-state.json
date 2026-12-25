@@ -1,0 +1,9 @@
+{
+  "projectId": "73224925",
+  "functions": {
+    "whisper-transcribe": {
+      "hasChanged": false,
+      "hash": "5d77447f6178ab21ceee8f583563413922a84d3f16558b6b191c99961841a7a8"
+    }
+  }
+}

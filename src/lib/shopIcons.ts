@@ -1,0 +1,25 @@
+const BASE = 'https://fscnzyihywubexjydxpz.supabase.co/storage/v1/object/public/stickers/pets/items';
+
+export const SHOP_ICONS: Record<string, string> = {
+  food1: `${BASE}/cat_food.webp`,
+  food2: `${BASE}/fish_treat.webp`,
+  drink1: `${BASE}/water.webp`,
+  drink2: `${BASE}/milk.webp`,
+  med1: `${BASE}/cold_medicine.webp`,
+  med2: `${BASE}/vitamin.webp`,
+  checkup1: `${BASE}/checkup.webp`,
+  toy1: `${BASE}/yarn_ball.webp`,
+  toy2: `${BASE}/teaser.webp`,
+  acc_item_ball: `${BASE}/ball.webp`,
+  acc_item_fish: `${BASE}/fish_toy.webp`,
+  acc_item_star: `${BASE}/star_toy.webp`,
+  acc_item_umbrella: `${BASE}/umbrella.webp`,
+  acc_hat_crown: `${BASE}/crown.webp`,
+  acc_hat_cap: `${BASE}/cap.webp`,
+  acc_hat_bow: `${BASE}/bow.webp`,
+  acc_hat_santa: `${BASE}/santa_hat.webp`,
+  acc_clo_scarf: `${BASE}/scarf.webp`,
+  acc_clo_cape: `${BASE}/cape.webp`,
+  acc_clo_sweater: `${BASE}/sweater.webp`,
+  acc_clo_uniform: `${BASE}/uniform.webp`,
+};

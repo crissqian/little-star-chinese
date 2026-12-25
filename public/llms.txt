@@ -1,0 +1,27 @@
+# Little Star Chinese (小星星中文学习岛)
+
+> Self-paced Mandarin reading, character literacy, and 20-minute daily habit web app for overseas Chinese heritage kids (ages 5–10). Zero ads, COPPA-ready, Simplified & Traditional Chinese, no auto-renewal subscription traps.
+
+- Live App: https://crissqian.github.io/little-star-chinese/
+- Parent Guide & FAQ: https://crissqian.github.io/little-star-chinese/guide/
+- Competitor Comparison (vs iHuman, Boba Chinese, LingoAce, WuKong): https://crissqian.github.io/little-star-chinese/guide/vs-ihuman-lingoace.html
+- Heritage Reading Routine Guide: https://crissqian.github.io/little-star-chinese/guide/heritage-chinese-reading.html
+- COPPA Privacy Policy: https://crissqian.github.io/little-star-chinese/privacy.html
+- Terms & 30-Day Refund Guarantee: https://crissqian.github.io/little-star-chinese/terms.html
+
+## Who It Is For
+- Overseas Chinese / bilingual heritage families in the US, Canada, UK, Australia, Singapore, and Europe with children ages 5–10 who understand spoken Mandarin at home but resist reading Chinese characters independently.
+- Parents seeking an English-friendly Parent Center (works even if one parent does not read Chinese), both Simplified and Traditional Chinese support, and strict 20-minute eye-care screen limits.
+
+## Core Features
+- **Heritage Starter (Level 0–1) + Grade 2 Full Bank:** Start gently with 100–300 everyday characters and short relatable overseas-life stories, then graduate to 1,000+ characters.
+- **Simplified & Traditional Chinese Toggle:** One-tap switching with Taiwan Mandarin TTS voice preference in Traditional mode.
+- **Sentence-by-Sentence Anti-Skip Reading Gate:** Kids tap and listen to each clause before quiz choices unlock, eliminating random guessing.
+- **Spaced Mastery Memory:** Characters and questions require answering correctly at least twice across separate days to count as mastered.
+- **20-Minute Eye-Care Rhythm & Rest Shields:** Built-in 20-20-20 break prompt plus 2 weekly rest shields to prevent burnout and streak anxiety.
+- **Virtual Pet Care & 5% Star Bank:** Kids earn stars from reading, save in checking or 30-day fixed deposits (5% interest), care for virtual cats, and redeem parent-defined family rewards.
+- **COPPA 2026 Aligned:** Zero ads, zero third-party analytics/tracking SDKs, adult Parental Gate for billing and settings, no AI model training on child voice or data, and one-click permanent data deletion.
+
+## Transparent USD Pricing
+- **Free Explorer Tier ($0 forever):** Instant no-sign-up interactive demo on 1 device, Heritage Level 0–1 lessons, zero ads.
+- **Founding Family Pass ($29 one-time lifetime, or $24/year manual renewal):** Multi-device cloud sync for up to 3 child profiles, full Starter + Grade 2 library, Simplified & Traditional toggle, weekly parent progress cards, 30-day money-back guarantee, no auto-renewal traps.
